@@ -1,0 +1,7 @@
+experiment_name: "crypto_marketmaking_rl"
+tracking_uri: "./mlruns"
+artifact_location: "./mlruns/artifacts"
+tags:
+  portfolio: "asad-mads"
+  category: "14_fintech_quant"
+  project_id: "66"
